@@ -412,3 +412,38 @@ footer .wrap{padding-bottom:40px}
 .sc .ds{margin-bottom:18px}.steps h2{margin-bottom:26px}
 .launch .wrap{z-index:1}
 @media(max-width:680px){.hero{height:calc(100svh - 58px)}}
+
+/* ================= 助成金図鑑 ================= */
+.toz{display:flex;align-items:center;gap:18px;width:fit-content;max-width:100%;margin:56px auto 0;padding:14px 44px 14px 26px;color:#fff;text-decoration:none;background:linear-gradient(90deg,#0b1024cc,#0b102466),url(i/dusk-s.webp) center/cover;clip-path:polygon(18px 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+.toz img{width:74px;height:84px;object-fit:contain}
+.toz span{font-weight:700;font-size:15px}.toz b{display:block;font-size:26px;font-weight:900;line-height:1.3}
+.zukan{min-height:100svh;padding:0 0 90px}
+.zukan .sky{position:fixed}
+.zukan .sky::after{content:"";position:absolute;inset:0;background:linear-gradient(#050a1a00 20%,#050a1a99 70%)}
+.zukan .head{padding-top:clamp(120px,24svh,240px);padding-bottom:26px}
+.zukan .head h1{margin:0;font-size:clamp(46px,10vw,132px);line-height:1.1;white-space:nowrap}
+.zukan .lead{font-weight:900;font-size:clamp(16px,2vw,22px);margin-bottom:12px;text-shadow:0 1px 8px #000a}
+.zbar{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.zbar label{flex:1;max-width:420px}
+.zbar input{width:100%;min-height:50px;border:0;border-radius:8px;padding:8px 16px;background:#fffaf0;color:var(--ink)}
+.zbar b{font-size:22px;white-space:nowrap}
+.zgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px}
+.zc{display:flex;flex-direction:column;text-align:left;border:0;padding:12px 12px 20px;background:#fffaf0;color:var(--ink);box-shadow:0 10px 26px #0006;transition:transform .25s}
+.zc:nth-child(3n+1){rotate:-.7deg}.zc:nth-child(3n){rotate:.7deg}
+.zc:hover{transform:translateY(-8px)}
+.zc .ph{position:relative;height:176px;overflow:hidden;background:var(--night)}
+.zc .ph img{width:100%;height:100%;object-fit:cover}
+.zc .stamp{position:absolute;right:12px;bottom:12px;padding:5px 12px;border:3px solid #fff;color:#fff;background:#a42a1ed9;font-weight:900;font-size:14px;line-height:1.35;text-align:center;rotate:-7deg}
+.zc .st{margin:16px 6px 0}.zc h2{margin:6px 6px 4px;font-size:18px;line-height:1.45;font-weight:900;word-break:normal;text-wrap:wrap}
+.zc .amt{margin:0 6px;font-weight:900;font-size:18px;line-height:1.4;color:#a8430a}
+.zc .nx{margin:4px 6px 0;font-weight:700;font-size:14px}
+.znone{padding:40px 0;font-weight:900;font-size:20px}
+@media(max-width:680px){
+ .zukan .head{padding-top:92px;align-items:flex-end}.zukan .head h1{font-size:clamp(42px,14.5vw,60px)}
+ .zukan .who .bub{display:none}
+ .zgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .zc{padding:8px 8px 14px}.zc .ph{height:116px}.zc .stamp{right:6px;bottom:6px;font-size:13px;padding:3px 8px;border-width:2px}
+ .zc h2{font-size:15px;margin-inline:3px}.zc .amt{font-size:15px;margin-inline:3px}.zc .st{margin:10px 3px 0;font-size:15px}.zc .nx{margin-inline:3px}
+ .toz{padding-right:34px;margin-top:40px}.toz b{font-size:22px}
+}
+@media(max-width:680px){.zukan .head{display:block;padding-top:168px}.zukan .who{position:absolute;right:0;top:64px}}

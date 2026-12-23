@@ -10,7 +10,7 @@ let w;
 try { w = load(fs.readFileSync(path.join(root, FILE), 'utf8')); } catch (e) { console.log('NG\n読み込めません: ' + e.message); process.exit(1); }
 const G = w.GRANTS, DATE = /^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])T([01]\d|2[0-3]):[0-5]\d$/;
 const T = ['森', '子ども', '地域', '基盤', '文化', '調べる'], K = ['try', 'staff', 'fun'], PAY = ['ok', 'part', 'no', 'ask'];
-const KEYS = ['id', 'n', 's', 'a', 'd', 'o', 'any', 'w', 'm', 't', 'k', 'pay', 'p', 'c', 'y', 'cue', 'u', 'skip'];
+const KEYS = ['id', 'n', 's', 'a', 'd', 'o', 'any', 'w', 'm', 't', 'k', 'pay', 'p', 'c', 'y', 'cue', 'u', 'skip', 'fin'];
 const SECRET = /[\w.+-]+@[\w-]+\.[\w.]+|0\d{1,4}-\d{1,4}-\d{3,4}|不採択|結果待ち|申請済み|申請中/;
 const realDate = s => { const d = new Date(s + ':00Z'); return !isNaN(d) && d.toISOString().slice(0, 16) === s; };
 
@@ -28,6 +28,8 @@ for (const g of G || []) {
   if (!Array.isArray(g.k) || g.k.some(x => !K.includes(x))) bad(id, 'k が決まった言葉ではありません');
   if (!PAY.includes(g.pay)) bad(id, 'pay は ok / part / no / ask');
   for (const k of ['d', 'o']) if (g[k] !== undefined && (!DATE.test(g[k]) || !realDate(g[k]))) bad(id, `${k} の日付がおかしい`);
+  if (g.fin !== undefined && !/^20\d\d-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?$/.test(g.fin)) bad(id, 'fin は 2026-12-17 か 2026-12 の形で');
+  if (g.fin && (g.d || g.o || g.any)) bad(id, 'fin がある時は d・o・any を消す（次の募集が出たら fin のほうを消す）');
   if (g.o && g.d && g.o >= g.d) bad(id, '受付開始が締切より後です');
   if (!g.d && !g.any && !(g.m >= 1 && g.m <= 12)) bad(id, '締切も随時もない時は m（次に動く月）が必要');
   if (!/^https:\/\/[^\s"'<>]+$/.test(g.u || '')) bad(id, 'u は https の公式ページ');

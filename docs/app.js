@@ -19,7 +19,7 @@ const calc = () => {
   for (const g of ALL) {
     const end = g.d ? jst(g.d) : Infinity, start = g.o ? jst(g.o) : -Infinity;
     g.end = end; g.left = g.d ? dayNo(end) - dayNo(NOW) : null;
-    g.done = end <= NOW;                                          // 締切を過ぎたら一覧から消える
+    g.done = end <= NOW || !!g.fin;                               // 締切を過ぎたら助成金図鑑（zukan.html）へ移る
     g.open = !g.done && start <= NOW && !!(g.d || g.any) && g.id !== 'kyumin';
     g.label = g.done ? '受付終了' : g.id === 'kyumin' ? '公募ごと' : g.open ? (g.any ? '随時受付' : g.left === 0 ? 'きょうまで' : `あと${g.left}日`) : g.o ? `${+g.o.slice(5, 7)}/${+g.o.slice(8, 10)} 受付開始` : `次は${g.m}月ごろ`;
     g.when = '';

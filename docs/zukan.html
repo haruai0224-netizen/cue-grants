@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>助成金図鑑｜ぼくらの助成金ポータル</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Shippori+Mincho+B1:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><a class="brand" href="./"><img src="i/logo.webp" alt="" width="40" height="31"><span>ぼくらの助成金ポータル</span></a></header>
+<nav class="tabs" aria-label="メニュー"><a href="./#now">締切</a><a href="./#find">さがす</a><a href="zukan.html" aria-current="page">図鑑</a><a href="./#board">リスト</a></nav>
+<main class="scene zukan">
+  <div class="sky" style="--sky:url(i/dusk.webp)"></div>
+  <div class="wrap">
+    <div class="head"><div><p class="lead">締切が終わった助成金</p><h1 class="pop">助成金図鑑</h1></div>
+      <div class="who"><span class="bub">また会えるよ！</span><img src="i/read.webp" alt="本を読むゆい"></div></div>
+    <div class="zbar"><label><span class="vh">キーワード</span><input id="zq" type="search" placeholder="キーワード" autocomplete="off"></label><b id="zn" aria-live="polite"></b></div>
+    <div class="zgrid" id="zg"></div>
+  </div>
+</main>
+<dialog id="dlg" aria-labelledby="dn"><div id="dbody"></div></dialog>
+<script src="grants.js"></script>
+<script src="zukan.js"></script>
+</body>
+</html>
