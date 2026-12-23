@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ぼくらの助成金ポータル</title>
+<meta name="claude:search" content="助成金を冒険のように選べるポータルサイト。星1から星5の難しさで助成金を探し、くわしい条件と締切を見て、挑戦リストに入れて準備を進められる。森から地球へのぼる映像と、宵の街やロケットの風景、案内役のキャラクターゆいが登場する、映画のような見た目。助成金リスト、補助金検索、grant finder。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Shippori+Mincho+B1:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar"><a class="brand" href="#top"><img src="i/logo.webp" alt="" width="40" height="31"><span>ぼくらの助成金ポータル</span></a></header>
+<nav class="tabs" aria-label="ページ内">
+  <a href="#now">締切</a><a href="#climb">むずかしさ</a><a href="#find">さがす</a><a href="#plan">相談</a><a href="#board">リスト<b id="navn" hidden></b></a>
+</nav>
+
+<main>
+<section class="hero" id="top">
+  <div class="panels" id="panels"></div>
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="heroText">
+    <p class="mincho">もし、助成金えらびが冒険だったら。</p>
+    <h1 id="title" aria-label="ぼくらの助成金ポータル"><span class="ln">ぼくらの</span><span class="ln">助成金</span><span class="ln">ポータル</span></h1>
+    <p class="tag" id="heroTag"></p>
+    <div class="cta"><a class="btn" href="#find">助成金をさがす</a><a class="btn ghost" href="#film">映画を観る</a></div>
+    <p class="mo"><button class="link" data-motion></button></p>
+  </div>
+  <img class="heroYui" src="i/logo-yui.webp" alt="CUEのロゴに座って両手を広げるゆい" width="760" height="640">
+</section>
+
+<section class="scene now" id="now">
+  <div class="sky" style="--sky:url(i/dusk.webp)"><canvas data-fx="5" aria-hidden="true"></canvas></div>
+  <div class="wrap head"><h2>まだ、間に合う。</h2>
+    <div class="who"><span class="bub">急げ〜！</span><img src="i/run.webp" alt="走るゆい" loading="lazy"></div></div>
+  <div class="reel" id="reel" tabindex="0" aria-label="締切が近い順の助成金"></div>
+  <div class="wrap reelnav"><button class="round" id="prev" aria-label="前へ">←</button><button class="round" id="next" aria-label="次へ">→</button></div>
+</section>
+
+<section class="climb" id="climb" aria-label="星1から星5のむずかしさ"><div class="stage" id="stage"></div></section>
+
+<section class="find" id="find">
+  <div class="scene band">
+    <div class="sky" style="--sky:url(i/town.webp);--pos:50% 78%"><canvas data-fx="1" aria-hidden="true"></canvas></div>
+    <div class="wrap head"><h2>助成金を、さがそう。</h2>
+      <div class="who"><span class="bub" id="findsay"></span><img id="findimg" src="i/guide.webp" alt="案内するゆい" loading="lazy"></div></div>
+  </div>
+  <div class="wrap">
+    <div class="stars" role="group" aria-label="星でしぼる" id="fstars"></div>
+    <div class="frow">
+      <label class="search"><span class="vh">キーワード</span><input id="q" type="search" placeholder="キーワード" autocomplete="off"></label>
+      <label><span class="vh">受付</span><select id="fst"><option value="">受付</option><option value="open">いま受付中</option><option value="soon">これから</option></select></label>
+      <label><span class="vh">テーマ</span><select id="ft"><option value="">テーマ</option><option value="森">森・環境</option><option value="子ども">子ども・若者</option><option value="地域">地域・居場所</option><option value="基盤">団体の土台</option><option value="文化">文化・デザイン</option><option value="調べる">調査・研究</option></select></label>
+      <label><span class="vh">使い方</span><select id="fk"><option value="">使い方</option><option value="try">お試し</option><option value="staff">人件費</option><option value="fun">ユニーク</option></select></label>
+    </div>
+    <p class="count"><b id="cnt" aria-live="polite"></b><button class="link" id="clear">もどす</button></p>
+    <div class="grid" id="grid"></div>
+    <button class="btn more" id="more" hidden></button>
+  </div>
+</section>
+
+<section class="scene plan" id="plan">
+  <div class="sky" style="--sky:url(i/nebula.webp)"><canvas data-fx="4" aria-hidden="true"></canvas></div>
+  <div class="wrap planin">
+    <div class="q"><h2>ゆいに、相談。</h2><div id="qs"></div></div>
+    <div class="ans"><div class="think"><img id="planimg" src="i/think.webp" alt="ゆい" loading="lazy"><p class="bub" id="plansay" aria-live="polite"></p></div><div id="picks"></div></div>
+  </div>
+</section>
+
+<section class="photos" aria-label="夢ノ森の写真">
+  <figure><img src="i/sunray.webp" alt="杉林に差しこむ朝の光とシダの葉" loading="lazy"></figure>
+  <figure><img src="i/beetle.webp" alt="落ち葉にとまる虹色のハンミョウ" loading="lazy"></figure>
+  <figure><img src="i/canopy.webp" alt="見上げた森と、苔むした枝" loading="lazy"></figure>
+  <figure><img src="i/lantern.webp" alt="小さな穴から光がもれる竹灯籠" loading="lazy"></figure>
+  <figure><img src="i/crab.webp" alt="赤い脚のサワガニ" loading="lazy"></figure>
+  <div class="wrap"><h2>この森から、<br>はじまる。</h2></div>
+</section>
+
+<section class="steps" id="steps">
+  <div class="vbg"><video data-v="tower" muted loop playsinline aria-hidden="true"></video></div>
+  <div class="wrap"><h2>挑戦の、進め方。</h2><ol id="sixlist"></ol></div>
+</section>
+
+<section class="scene launch" aria-label="打ち上げ">
+  <div class="sky" style="--sky:url(i/clouds.webp)"></div>
+  <div class="rocket"><img src="i/rocket.webp" alt="空へのぼるロケット" loading="lazy"><i></i></div>
+  <div class="wrap"><h2>さあ、<br>打ち上げよう。</h2></div>
+  <img class="astro" src="i/yui-astronaut.webp" alt="宇宙服で星を持つゆい" loading="lazy">
+</section>
+
+<section class="scene board" id="board">
+  <div class="sky" style="--sky:url(i/morning.webp)"><canvas data-fx="2" aria-hidden="true"></canvas></div>
+  <div class="wrap">
+    <div class="head"><div><h2>わたしの挑戦。</h2><p class="tiny">この端末だけに保存されます</p></div>
+      <div class="who"><span class="bub" id="boardsay"></span><img src="i/heart.webp" alt="ハートを抱えるゆい" loading="lazy"></div></div>
+    <div id="blist"></div>
+  </div>
+</section>
+
+<section class="film" id="film">
+  <video data-v="letters" id="teaser" muted loop playsinline aria-hidden="true"></video>
+  <div class="filmin" id="filmin"><button class="play" id="play"><span aria-hidden="true"></span>映画を観る</button><p>1分57秒・音が出ます</p></div>
+</section>
+</main>
+
+<footer>
+  <video data-v="play" muted loop playsinline aria-hidden="true"></video>
+  <div class="wrap"><img src="i/logo.webp" alt="" width="60" height="46" loading="lazy"><p><b>NPO法人 夢ノ森伴走者CUE</b></p><p class="small"><span id="upd"></span><button class="link" data-motion></button></p></div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dn"><div id="dbody"></div></dialog>
+<div class="cutin" id="cutin" aria-hidden="true"><i></i><i></i><i></i><img src="i/run.webp" alt=""><p><span>挑戦フェーズ</span><span>突入！</span></p></div>
+<div class="rocketfx" id="rocketfx" aria-hidden="true"><img src="i/rocket.webp" alt=""><i></i></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="grants.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
