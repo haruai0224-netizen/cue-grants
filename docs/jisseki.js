@@ -11,8 +11,8 @@ window.JISSEKI = [
 {y:2025,n:'SDGs HYOGO 青年チャレンジ',by:'兵庫県青少年本部',amt:98000},
 {y:2024,n:'地域づくり活動NPO事業助成',by:'ひょうごボランタリープラザ',amt:350000,w:'特別養護老人ホームを舞台とした「世代間交流カフェ」運営事業',u:'https://www.hyogo-vplaza.jp/grant_donation/plaza_grant/archive_grant_ichiran/entry-130470.html'},
 {y:2024,n:'新ひょうご・みんなで支え合い基金',by:'ひょうごコミュニティ財団',amt:173000,w:'デジタル技術を活用した「スマホ講座」を通じて行う世代間交流事業',u:'https://hyogo.communityfund.jp/npo_no_minasama/sasaeai-2/sasaeai_2024-2/'},
-{y:2024,n:'ひょうご環境保全創造活動助成（スタートアップ支援）',by:'ひょうご環境創造協会',w:'前年度より継続中の里山管理・環境保全啓発事業における里山環境保全活動記録',u:'https://www.eco-hyogo.jp/ecoplaza/files/1717/4616/5145/katsudozyosei-R6.pdf'},
-{y:2023,n:'ひょうご環境保全創造活動助成（スタートアップ支援）',by:'ひょうご環境創造協会',w:'里山管理・環境保全啓発事業',u:'https://www.eco-hyogo.jp/ecoplaza/files/2717/1290/2776/katsudozyosei-R5.pdf'},
+{y:2024,n:'ひょうご環境保全創造活動助成（スタートアップ支援）',by:'ひょうご環境創造協会',amt:154000,w:'前年度より継続中の里山管理・環境保全啓発事業における里山環境保全活動記録',u:'https://www.eco-hyogo.jp/ecoplaza/files/1717/4616/5145/katsudozyosei-R6.pdf'},
+{y:2023,n:'ひょうご環境保全創造活動助成（スタートアップ支援）',by:'ひょうご環境創造協会',amt:198000,w:'里山管理・環境保全啓発事業',u:'https://www.eco-hyogo.jp/ecoplaza/files/2717/1290/2776/katsudozyosei-R5.pdf'},
 ];
 {
 const E = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), $ = s => document.querySelector(s);
