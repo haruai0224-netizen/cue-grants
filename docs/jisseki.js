@@ -4,7 +4,7 @@
 window.JISSEKI = [
 {y:2026,n:'地球環境基金（発展型）',by:'環境再生保全機構',amt:6900000,w:'森のまなび舎プロジェクト ― 里山再生と若者育成の循環拠点づくり ―',now:1,term:'2026年4月〜2027年3月',im:'i/sunray.webp',u:'https://www.erca.go.jp/jfge/subsidy/grant/pdf/2026_document_02.pdf'},
 {y:2026,n:'ドコモ市民活動団体助成（環境分野）',by:'モバイル・コミュニケーション・ファンド',amt:1100000,w:'100年先まで紡ぐ「ひみつきち」づくり 〜次世代がつくる人と自然の緩衝地帯〜',now:1,term:'2026年9月〜2027年8月',im:'i/canopy.webp',u:'https://www.mcfund.or.jp/jyosei/2026/no24/000491.html'},
-{y:2025,n:'住民参画型森林整備',by:'兵庫県',amt:161000,at:'2025年度',w:'夢前町の里山の森林整備',now:1,term:'2024年4月〜2027年3月',im:'i/beetle.webp'},
+{y:2025,n:'住民参画型森林整備',by:'兵庫県',amt:161000,at:'2025年度',w:'夢前町の里山の森林整備',now:1,term:'2024年4月〜2027年3月（今年度で終了）',im:'i/beetle.webp'},
 {y:2025,n:'ドコモ市民活動団体助成（環境分野）',by:'モバイル・コミュニケーション・ファンド',amt:1100000,w:'次世代の、次世代による、次世代のための100年先まで紡ぐ「ひみつきち」づくり',u:'https://www.mcfund.or.jp/jyosei/2025/no23/000442.html'},
 {y:2025,n:'地域づくり活動NPO事業助成',by:'ひょうごボランタリープラザ',amt:450000,w:'ユース世代主体のCafeむすびめを舞台とした“伝わる”地域共助モデル構築事業',u:'https://www.hyogo-vplaza.jp/grant_donation/plaza_grant/archive_grant_ichiran/entry-131579.html'},
 {y:2025,n:'ひょうご・みんなで支え合い基金 若者活動応援',by:'ひょうごコミュニティ財団',amt:200000,w:'ユース世代を対象とした地域密着型チームビルディングによる人材育成プログラム事業',u:'https://hyogo.communityfund.jp/npo_no_minasama/sasaeai-2/sasaeai_2025-wakamonokodomo/'},
