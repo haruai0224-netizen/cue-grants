@@ -15,7 +15,7 @@
 
 <header class="bar"><a class="brand" href="#top"><img src="i/logo.webp" alt="" width="40" height="31"><span>ぼくらの助成金ポータル</span></a></header>
 <nav class="tabs" aria-label="ページ内">
-  <a href="#now">締切</a><a href="#climb">むずかしさ</a><a href="#find">さがす</a><a href="#plan">相談</a><a href="#board">リスト<b id="navn" hidden></b></a>
+  <a href="#now">締切</a><a class="pc" href="#climb">むずかしさ</a><a href="#find">さがす</a><a class="pc" href="#plan">相談</a><a href="zukan.html">図鑑</a><a href="jisseki.html">実績</a><a href="#board">リスト<b id="navn" hidden></b></a>
 </nav>
 
 <main>
@@ -26,7 +26,7 @@
     <p class="mincho">もし、助成金えらびが冒険だったら。</p>
     <h1 id="title" aria-label="ぼくらの助成金ポータル"><span class="ln">ぼくらの</span><span class="ln">助成金</span><span class="ln">ポータル</span></h1>
     <p class="tag" id="heroTag"></p>
-    <div class="cta"><a class="btn" href="#find">助成金をさがす</a><a class="btn ghost" href="#film">映画を観る</a></div>
+    <div class="cta"><a class="btn" href="#find">助成金をさがす</a><a class="btn ghost" href="zukan.html">助成金図鑑</a><a class="btn ghost" href="jisseki.html">CUEの採択実績</a><a class="btn ghost" href="#film">映画を観る</a></div>
     <p class="mo"><button class="link" data-motion></button></p>
   </div>
   <img class="heroYui" src="i/logo-yui.webp" alt="CUEのロゴに座って両手を広げるゆい" width="760" height="640">
@@ -59,7 +59,7 @@
     <p class="count"><b id="cnt" aria-live="polite"></b><button class="link" id="clear">もどす</button></p>
     <div class="grid" id="grid"></div>
     <button class="btn more" id="more" hidden></button>
-    <a class="toz" href="zukan.html"><img src="i/read.webp" alt="" loading="lazy"><span><b>助成金図鑑</b>締切が終わった助成金</span></a>
+    <div class="tozs"><a class="toz" href="zukan.html"><img src="i/read.webp" alt="" loading="lazy"><span><b>助成金図鑑</b>締切が終わった助成金</span></a><a class="toz" href="jisseki.html"><img src="i/jump.webp" alt="" loading="lazy"><span><b>CUEの採択実績</b>これまでに選ばれた助成金</span></a></div>
   </div>
 </section>
 
@@ -109,7 +109,7 @@
 
 <footer>
   <video data-v="play" muted loop playsinline aria-hidden="true"></video>
-  <div class="wrap"><img src="i/logo.webp" alt="" width="60" height="46" loading="lazy"><p><b>NPO法人 夢ノ森伴走者CUE</b></p><p class="small"><a class="link" href="zukan.html">助成金図鑑</a><span id="upd"></span><button class="link" data-motion></button></p></div>
+  <div class="wrap"><img src="i/logo.webp" alt="" width="60" height="46" loading="lazy"><p><b>NPO法人 夢ノ森伴走者CUE</b></p><p class="small"><a class="link" href="zukan.html">助成金図鑑</a><a class="link" href="jisseki.html">採択実績</a><span id="upd"></span><button class="link" data-motion></button></p></div>
 </footer>
 
 <dialog id="dlg" aria-labelledby="dn"><div id="dbody"></div></dialog>
